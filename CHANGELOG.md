@@ -12,6 +12,13 @@ inside the TIA Portal project after extracting the archive.
 
 ---
 
+## [1.0.7a] - 2026-07-30
+
+### Changed
+- Release version for machine suppliers.
+
+---
+
 ## [0.1.6] - 2026-05-27
 
 ### Changed
